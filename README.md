@@ -4,7 +4,7 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/kellen-kern/"><img src="./assets/btn-site.svg" alt="LinkedIn" height="40"/></a>
+<a href="https://www.linkedin.com/in/kellen-kern/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="40"/></a>
 &nbsp;
 <a href="mailto:kellenrocha201711@gmail.com"><img src="./assets/btn-hello.svg" alt="Say Hello" height="40"/></a>
 &nbsp;
