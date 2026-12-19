@@ -1,0 +1,19 @@
+<svg width="920" height="108" viewBox="0 0 920 108" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="5+ years of experience, 3 companies, 10+ technologies, 3 languages">
+  <rect width="920" height="108" rx="20" fill="#100C1A"/>
+  <rect x="0.5" y="0.5" width="919" height="107" rx="19.5" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" text-anchor="middle">
+    <text x="115" y="50" fill="#F7F3FF" font-size="28" font-weight="700">5+</text>
+    <text x="115" y="76" fill="#B7ADC9" font-size="13">Years of experience</text>
+    <text x="345" y="50" fill="#F7F3FF" font-size="28" font-weight="700">3</text>
+    <text x="345" y="76" fill="#B7ADC9" font-size="13">Companies</text>
+    <text x="575" y="50" fill="#F7F3FF" font-size="28" font-weight="700">10+</text>
+    <text x="575" y="76" fill="#B7ADC9" font-size="13">Technologies</text>
+    <text x="805" y="50" fill="#F7F3FF" font-size="28" font-weight="700">3</text>
+    <text x="805" y="76" fill="#B7ADC9" font-size="13">Languages</text>
+  </g>
+  <g stroke="#FFFFFF" stroke-opacity="0.08">
+    <line x1="230" y1="28" x2="230" y2="80"/>
+    <line x1="460" y1="28" x2="460" y2="80"/>
+    <line x1="690" y1="28" x2="690" y2="80"/>
+  </g>
+</svg>

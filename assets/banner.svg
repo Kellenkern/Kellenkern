@@ -1,0 +1,31 @@
+<svg width="920" height="248" viewBox="0 0 920 248" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Kéllen Kern, Software Engineer">
+  <defs>
+    <radialGradient id="glowL" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(40 0) scale(420 220)">
+      <stop stop-color="#7C3AED" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#07040F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowR" cx="1" cy="0.2" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(920 20) rotate(180) scale(320 180)">
+      <stop stop-color="#C026D3" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#07040F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="188" y1="168" x2="430" y2="168" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A855F7"/>
+      <stop offset="1" stop-color="#E879F9"/>
+    </linearGradient>
+    <linearGradient id="kk" x1="40" y1="36" x2="76" y2="72" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A855F7"/>
+      <stop offset="1" stop-color="#E879F9"/>
+    </linearGradient>
+  </defs>
+  <rect width="920" height="248" rx="24" fill="#07040F"/>
+  <rect width="920" height="248" rx="24" fill="url(#glowL)"/>
+  <rect width="920" height="248" rx="24" fill="url(#glowR)"/>
+  <rect x="40" y="36" width="36" height="36" rx="10" fill="url(#kk)"/>
+  <text x="58" y="59" text-anchor="middle" fill="#F7F3FF" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="700">KK</text>
+  <text x="88" y="59" fill="#F7F3FF" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="600">Kéllen Kern</text>
+  <text x="40" y="112" fill="#B7ADC9" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" letter-spacing="2.4">HELLO</text>
+  <text x="40" y="136" fill="#B7ADC9" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16">This is Kéllen Kern</text>
+  <text x="40" y="176" fill="#F7F3FF" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="36" font-weight="700">Software Engineer</text>
+  <text x="40" y="210" fill="url(#accent)" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="18">Web, mobile, and AI</text>
+  <text x="876" y="210" text-anchor="end" fill="#B7ADC9" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13">Campo Bom, Brazil</text>
+</svg>
